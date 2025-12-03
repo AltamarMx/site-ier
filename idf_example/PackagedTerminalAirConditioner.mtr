@@ -1,0 +1,40 @@
+Program Version,EnergyPlus, Version 25.1.0-68a4a7c774, YMD=2025.11.24 13:26
+1,5,Environment Title[],Latitude[deg],Longitude[deg],Time Zone[],Elevation[m]
+2,8,Day of Simulation[],Month[],Day of Month[],DST Indicator[1=yes 0=no],Hour[],StartMinute[],EndMinute[],DayType
+3,5,Cumulative Day of Simulation[],Month[],Day of Month[],DST Indicator[1=yes 0=no],DayType  ! When Daily Meters Requested
+4,2,Cumulative Days of Simulation[],Month[]  ! When Monthly Meters Requested
+5,1,Cumulative Days of Simulation[] ! When Run Period Meters Requested
+6,1,Calendar Year of Simulation[] ! When Annual Meters Requested
+51,9,Electricity:Facility [J] !Monthly [Value,Min,Day,Hour,Minute,Max,Day,Hour,Minute]
+158,9,Electricity:Building [J] !Monthly [Value,Min,Day,Hour,Minute,Max,Day,Hour,Minute]
+194,9,InteriorLights:Electricity [J] !Monthly [Value,Min,Day,Hour,Minute,Max,Day,Hour,Minute]
+63,9,Electricity:HVAC [J] !Monthly [Value,Min,Day,Hour,Minute,Max,Day,Hour,Minute]
+53,11,Electricity:Facility [J] !RunPeriod [Value,Min,Month,Day,Hour,Minute,Max,Month,Day,Hour,Minute]
+160,11,Electricity:Building [J] !RunPeriod [Value,Min,Month,Day,Hour,Minute,Max,Month,Day,Hour,Minute]
+196,11,InteriorLights:Electricity [J] !RunPeriod [Value,Min,Month,Day,Hour,Minute,Max,Month,Day,Hour,Minute]
+65,11,Electricity:HVAC [J] !RunPeriod [Value,Min,Month,Day,Hour,Minute,Max,Month,Day,Hour,Minute]
+End of Data Dictionary
+1,MIAMI INTL AP ANN HTG 99.6% CONDNS DB,  18.70, -99.17,  -6.00, 995.80
+4,1, 1
+51,469920821.85156584,1803909.2829119512,21,19,15,8907479.076678328,21,13,15
+63,130069887.60909644,654856.3291140415,21,16,60,1926351.6093648046,21, 6,60
+158,339494991.4080002,163614.402,21, 1,15,8061977.34,21, 9,15
+194,147907419.4080004,163614.402,21, 1,15,3272288.04,21, 8,15
+5,1
+53,469920821.85156584,1803909.2829119512, 1,21,19,15,8907479.076678328, 1,21,13,15
+65,130069887.60909644,654856.3291140415, 1,21,16,60,1926351.6093648046, 1,21, 6,60
+160,339494991.4080002,163614.402, 1,21, 1,15,8061977.34, 1,21, 9,15
+196,147907419.4080004,163614.402, 1,21, 1,15,3272288.04, 1,21, 8,15
+1,MIAMI INTL AP ANN CLG .4% CONDNS DB=>MWB,  18.70, -99.17,  -6.00, 995.80
+4,1, 7
+51,633754195.3245306,1424999.7299426256,21, 6,60,13330124.169467855,21,16,60
+63,294259203.91653067,99999999999999.0,21,16,60,5268146.829467858,21,16,60
+158,339494991.4080002,99999999999999.0,21, 1,15,-99999999999999.0,21, 9,15
+194,147907419.4080004,99999999999999.0,21, 1,15,-99999999999999.0,21, 8,15
+5,1
+53,633754195.3245306,1424999.7299426256, 7,21, 6,60,13330124.169467855, 7,21,16,60
+65,294259203.91653067,99999999999999.0, 1,21,16,60,5268146.829467858, 7,21,16,60
+160,339494991.4080002,99999999999999.0, 1,21, 1,15,-99999999999999.0, 1,21, 9,15
+196,147907419.4080004,99999999999999.0, 1,21, 1,15,-99999999999999.0, 1,21, 8,15
+End of Data
+ Number of Records Written=          16

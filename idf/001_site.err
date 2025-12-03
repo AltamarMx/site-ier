@@ -1,0 +1,50 @@
+Program Version,EnergyPlus, Version 25.1.0-68a4a7c774, YMD=2025.12.03 12:35,
+   ************* Beginning Zone Sizing Calculations
+   ** Warning ** SetUpDesignDay: Entered DesignDay Barometric Pressure=101217 differs by more than 10% from Standard Barometric Pressure=89920.
+   **   ~~~   ** ...occurs in DesignDay=MIAMI INTL AP ANN HTG 99.6% CONDNS DB, Standard Pressure (based on elevation) will be used.
+   ** Warning ** SetUpZoneSizingArrays: Sizing for Zone="TZ_LAB" will use Sizing:Zone specifications listed for Zone="TZ_ SITE".
+   ** Warning ** Calculated design cooling load for zone=TZ_ SITE is zero.
+   **   ~~~   ** Check Sizing:Zone and ZoneControl:Thermostat inputs.
+   ** Warning ** Calculated design cooling load for zone=TZ_LAB is zero.
+   **   ~~~   ** Check Sizing:Zone and ZoneControl:Thermostat inputs.
+   ** Warning ** Calculated design heating load for zone=TZ_LAB is zero.
+   **   ~~~   ** Check Sizing:Zone and ZoneControl:Thermostat inputs.
+   ************* FanSystem::set_size: Potential issue with equipment sizing for Fan:SystemModel SITEPTACFAN
+   **   ~~~   ** User-Specified Design Maximum Air Flow Rate [m3/s] = 0.40000
+   **   ~~~   ** differs from Design Size Design Maximum Air Flow Rate [m3/s] = 0.19468
+   **   ~~~   ** This may, or may not, indicate mismatched component sizes.
+   **   ~~~   ** Verify that the value entered is intended and is consistent with other components.
+   ************* SizeUnitarySystem: Potential issue with equipment sizing for ZoneHVAC:PackagedTerminalAirConditioner SITEPTAC
+   **   ~~~   ** User-Specified Cooling Supply Air Flow Rate [m3/s] = 0.40000
+   **   ~~~   ** differs from Design Size Cooling Supply Air Flow Rate [m3/s] = 0.19468
+   **   ~~~   ** This may, or may not, indicate mismatched component sizes.
+   **   ~~~   ** Verify that the value entered is intended and is consistent with other components.
+   ************* SizeUnitarySystem: Potential issue with equipment sizing for ZoneHVAC:PackagedTerminalAirConditioner SITEPTAC
+   **   ~~~   ** User-Specified Heating Supply Air Flow Rate [m3/s] = 0.40000
+   **   ~~~   ** differs from Design Size Heating Supply Air Flow Rate [m3/s] = 0.19468
+   **   ~~~   ** This may, or may not, indicate mismatched component sizes.
+   **   ~~~   ** Verify that the value entered is intended and is consistent with other components.
+   ************* SizeDXCoil: Potential issue with equipment sizing for Coil:Cooling:DX:SingleSpeed SITEPTACDXCOOLCOIL
+   **   ~~~   ** User-Specified Rated Air Flow Rate [m3/s] = 0.40000
+   **   ~~~   ** differs from Design Size Rated Air Flow Rate [m3/s] = 0.19468
+   **   ~~~   ** This may, or may not, indicate mismatched component sizes.
+   **   ~~~   ** Verify that the value entered is intended and is consistent with other components.
+   ************* SizeDXCoil: Potential issue with equipment sizing for Coil:Cooling:DX:SingleSpeed SITEPTACDXCOOLCOIL
+   **   ~~~   ** User-Specified Gross Rated Total Cooling Capacity [W] = 7200.00000
+   **   ~~~   ** differs from Design Size Gross Rated Total Cooling Capacity [W] = 4931.52172
+   **   ~~~   ** This may, or may not, indicate mismatched component sizes.
+   **   ~~~   ** Verify that the value entered is intended and is consistent with other components.
+   ************* Testing Individual Branch Integrity
+   ************* All Branches passed integrity testing
+   ************* Testing Individual Supply Air Path Integrity
+   ************* All Supply Air Paths passed integrity testing
+   ************* Testing Individual Return Air Path Integrity
+   ************* All Return Air Paths passed integrity testing
+   ************* No node connection errors were found.
+   ************* Beginning Simulation
+   ************* Simulation Error Summary *************
+   ************* There are 27 unused schedules in input.
+   ************* Use Output:Diagnostics,DisplayUnusedSchedules; to see them.
+   ************* EnergyPlus Warmup Error Summary. During Warmup: 0 Warning; 0 Severe Errors.
+   ************* EnergyPlus Sizing Error Summary. During Sizing: 5 Warning; 0 Severe Errors.
+   ************* EnergyPlus Completed Successfully-- 5 Warning; 0 Severe Errors; Elapsed Time=00hr 00min 13.39sec
